@@ -1,0 +1,387 @@
+[
+    {
+        "ma": "DK0001",
+        "ma_hv": "HV010",
+        "ma_lop": "L001",
+        "ngay_dk": "22/10/2026",
+        "hoc_phi": 3600000.0,
+        "giam_gia": 0.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 3600000.0
+            }
+        ],
+        "diem_gk": null,
+        "diem_ck": null
+    },
+    {
+        "ma": "DK0002",
+        "ma_hv": "HV003",
+        "ma_lop": "L003",
+        "ngay_dk": "10/11/2026",
+        "hoc_phi": 4200000.0,
+        "giam_gia": 5.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 3990000.0
+            }
+        ],
+        "diem_gk": 3.7,
+        "diem_ck": 6.9
+    },
+    {
+        "ma": "DK0003",
+        "ma_hv": "HV003",
+        "ma_lop": "L002",
+        "ngay_dk": "29/10/2026",
+        "hoc_phi": 4200000.0,
+        "giam_gia": 5.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 3990000.0
+            }
+        ],
+        "diem_gk": 5.8,
+        "diem_ck": 6.0
+    },
+    {
+        "ma": "DK0004",
+        "ma_hv": "HV024",
+        "ma_lop": "L004",
+        "ngay_dk": "09/11/2026",
+        "hoc_phi": 6600000.0,
+        "giam_gia": 5.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 6270000.0
+            }
+        ],
+        "diem_gk": 8.2,
+        "diem_ck": 7.0
+    },
+    {
+        "ma": "DK0005",
+        "ma_hv": "HV008",
+        "ma_lop": "L004",
+        "ngay_dk": "03/11/2026",
+        "hoc_phi": 6600000.0,
+        "giam_gia": 10.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 5940000.0
+            }
+        ],
+        "diem_gk": 6.6,
+        "diem_ck": 5.2
+    },
+    {
+        "ma": "DK0006",
+        "ma_hv": "HV008",
+        "ma_lop": "L003",
+        "ngay_dk": "12/11/2026",
+        "hoc_phi": 4200000.0,
+        "giam_gia": 0.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 2940000.0
+            }
+        ],
+        "diem_gk": 9.1,
+        "diem_ck": 8.9
+    },
+    {
+        "ma": "DK0007",
+        "ma_hv": "HV017",
+        "ma_lop": "L003",
+        "ngay_dk": "28/10/2026",
+        "hoc_phi": 4200000.0,
+        "giam_gia": 5.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 3990000.0
+            }
+        ],
+        "diem_gk": null,
+        "diem_ck": null
+    },
+    {
+        "ma": "DK0008",
+        "ma_hv": "HV023",
+        "ma_lop": "L002",
+        "ngay_dk": "03/11/2026",
+        "hoc_phi": 4200000.0,
+        "giam_gia": 0.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 1260000.0
+            }
+        ],
+        "diem_gk": null,
+        "diem_ck": null
+    },
+    {
+        "ma": "DK0009",
+        "ma_hv": "HV023",
+        "ma_lop": "L004",
+        "ngay_dk": "23/10/2026",
+        "hoc_phi": 6600000.0,
+        "giam_gia": 10.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 2970000.0
+            }
+        ],
+        "diem_gk": null,
+        "diem_ck": null
+    },
+    {
+        "ma": "DK0010",
+        "ma_hv": "HV019",
+        "ma_lop": "L005",
+        "ngay_dk": "27/10/2026",
+        "hoc_phi": 5850000.0,
+        "giam_gia": 10.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 2632000.0
+            }
+        ],
+        "diem_gk": 7.6,
+        "diem_ck": 7.1
+    },
+    {
+        "ma": "DK0011",
+        "ma_hv": "HV001",
+        "ma_lop": "L005",
+        "ngay_dk": "07/11/2026",
+        "hoc_phi": 5850000.0,
+        "giam_gia": 0.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 1755000.0
+            }
+        ],
+        "diem_gk": 3.5,
+        "diem_ck": 5.8
+    },
+    {
+        "ma": "DK0012",
+        "ma_hv": "HV006",
+        "ma_lop": "L004",
+        "ngay_dk": "12/11/2026",
+        "hoc_phi": 6600000.0,
+        "giam_gia": 5.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 6270000.0
+            }
+        ],
+        "diem_gk": 5.2,
+        "diem_ck": 8.1
+    },
+    {
+        "ma": "DK0013",
+        "ma_hv": "HV006",
+        "ma_lop": "L001",
+        "ngay_dk": "16/11/2026",
+        "hoc_phi": 3600000.0,
+        "giam_gia": 0.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 3600000.0
+            }
+        ],
+        "diem_gk": null,
+        "diem_ck": null
+    },
+    {
+        "ma": "DK0014",
+        "ma_hv": "HV016",
+        "ma_lop": "L005",
+        "ngay_dk": "23/10/2026",
+        "hoc_phi": 5850000.0,
+        "giam_gia": 5.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 5557500.0
+            }
+        ],
+        "diem_gk": null,
+        "diem_ck": null
+    },
+    {
+        "ma": "DK0015",
+        "ma_hv": "HV016",
+        "ma_lop": "L003",
+        "ngay_dk": "07/11/2026",
+        "hoc_phi": 4200000.0,
+        "giam_gia": 0.0,
+        "thanh_toan": [],
+        "diem_gk": 4.4,
+        "diem_ck": 6.0
+    },
+    {
+        "ma": "DK0016",
+        "ma_hv": "HV021",
+        "ma_lop": "L003",
+        "ngay_dk": "05/11/2026",
+        "hoc_phi": 4200000.0,
+        "giam_gia": 0.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 4200000.0
+            }
+        ],
+        "diem_gk": 7.0,
+        "diem_ck": 5.8
+    },
+    {
+        "ma": "DK0017",
+        "ma_hv": "HV021",
+        "ma_lop": "L005",
+        "ngay_dk": "05/11/2026",
+        "hoc_phi": 5850000.0,
+        "giam_gia": 20.0,
+        "thanh_toan": [],
+        "diem_gk": 9.0,
+        "diem_ck": 7.7
+    },
+    {
+        "ma": "DK0018",
+        "ma_hv": "HV005",
+        "ma_lop": "L003",
+        "ngay_dk": "14/10/2026",
+        "hoc_phi": 4200000.0,
+        "giam_gia": 10.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 3780000.0
+            }
+        ],
+        "diem_gk": 4.7,
+        "diem_ck": 7.0
+    },
+    {
+        "ma": "DK0019",
+        "ma_hv": "HV022",
+        "ma_lop": "L001",
+        "ngay_dk": "16/10/2026",
+        "hoc_phi": 3600000.0,
+        "giam_gia": 10.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 2268000.0
+            }
+        ],
+        "diem_gk": 3.5,
+        "diem_ck": 5.9
+    },
+    {
+        "ma": "DK0020",
+        "ma_hv": "HV009",
+        "ma_lop": "L003",
+        "ngay_dk": "08/11/2026",
+        "hoc_phi": 4200000.0,
+        "giam_gia": 0.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 4200000.0
+            }
+        ],
+        "diem_gk": 4.2,
+        "diem_ck": 5.6
+    },
+    {
+        "ma": "DK0021",
+        "ma_hv": "HV018",
+        "ma_lop": "L001",
+        "ngay_dk": "29/10/2026",
+        "hoc_phi": 3600000.0,
+        "giam_gia": 0.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 1800000.0
+            }
+        ],
+        "diem_gk": 6.7,
+        "diem_ck": 7.1
+    },
+    {
+        "ma": "DK0022",
+        "ma_hv": "HV012",
+        "ma_lop": "L003",
+        "ngay_dk": "19/10/2026",
+        "hoc_phi": 4200000.0,
+        "giam_gia": 5.0,
+        "thanh_toan": [],
+        "diem_gk": 3.9,
+        "diem_ck": 9.8
+    },
+    {
+        "ma": "DK0023",
+        "ma_hv": "HV011",
+        "ma_lop": "L005",
+        "ngay_dk": "08/11/2026",
+        "hoc_phi": 5850000.0,
+        "giam_gia": 0.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 5850000.0
+            }
+        ],
+        "diem_gk": 8.3,
+        "diem_ck": 6.3
+    },
+    {
+        "ma": "DK0024",
+        "ma_hv": "HV013",
+        "ma_lop": "L001",
+        "ngay_dk": "20/10/2026",
+        "hoc_phi": 3600000.0,
+        "giam_gia": 0.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 3600000.0
+            }
+        ],
+        "diem_gk": 5.2,
+        "diem_ck": 5.7
+    },
+    {
+        "ma": "DK0025",
+        "ma_hv": "HV002",
+        "ma_lop": "L005",
+        "ngay_dk": "31/10/2026",
+        "hoc_phi": 5850000.0,
+        "giam_gia": 10.0,
+        "thanh_toan": [
+            {
+                "ngay": "22/11/2026",
+                "so_tien": 5265000.0
+            }
+        ],
+        "diem_gk": 6.1,
+        "diem_ck": 3.6
+    }
+]
