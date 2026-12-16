@@ -5,3 +5,5 @@ error.log
 chung_nhan/
 .vscode/
 .idea/
+.DS_Store
+**/.DS_Store
