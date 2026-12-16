@@ -1,0 +1,29 @@
+[
+    {
+        "ma": "GV001",
+        "ho_ten": "Trần Mỹ Linh",
+        "ngay_sinh": "03/05/1983",
+        "sdt": "0938813998",
+        "email": "gv1@trungtam.vn",
+        "chuyen_mon": "IELTS",
+        "luong_gio": 250000.0
+    },
+    {
+        "ma": "GV002",
+        "ho_ten": "Lê Hoàng Nam",
+        "ngay_sinh": "14/10/1990",
+        "sdt": "0988797309",
+        "email": "gv2@trungtam.vn",
+        "chuyen_mon": "Giao tiếp",
+        "luong_gio": 200000.0
+    },
+    {
+        "ma": "GV003",
+        "ho_ten": "Nguyễn Thu Hà",
+        "ngay_sinh": "30/03/1983",
+        "sdt": "0931707536",
+        "email": "gv3@trungtam.vn",
+        "chuyen_mon": "TOEIC",
+        "luong_gio": 250000.0
+    }
+]

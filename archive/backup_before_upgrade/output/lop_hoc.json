@@ -1,0 +1,47 @@
+[
+    {
+        "ma": "L001",
+        "ten": "A1 - Sáng T2/T4",
+        "ma_khoa": "KH001",
+        "ma_gv": "GV002",
+        "si_so_toi_da": 8,
+        "ngay_khai_giang": "01/10/2026",
+        "lich_hoc": "Thứ 2, 4 (8:00-10:00)"
+    },
+    {
+        "ma": "L002",
+        "ten": "A2 - Tối T3/T5",
+        "ma_khoa": "KH002",
+        "ma_gv": "GV002",
+        "si_so_toi_da": 10,
+        "ngay_khai_giang": "25/08/2026",
+        "lich_hoc": "Thứ 3, 5 (18:30-20:30)"
+    },
+    {
+        "ma": "L003",
+        "ten": "Giao tiếp - Cuối tuần",
+        "ma_khoa": "KH003",
+        "ma_gv": "GV003",
+        "si_so_toi_da": 8,
+        "ngay_khai_giang": "01/10/2026",
+        "lich_hoc": "Thứ 7, CN (9:00-11:00)"
+    },
+    {
+        "ma": "L004",
+        "ten": "IELTS 6.5 - Tối T2/T4/T6",
+        "ma_khoa": "KH004",
+        "ma_gv": "GV001",
+        "si_so_toi_da": 12,
+        "ngay_khai_giang": "02/09/2026",
+        "lich_hoc": "Thứ 2, 4, 6 (19:00-21:00)"
+    },
+    {
+        "ma": "L005",
+        "ten": "TOEIC 700+ - Tối T3/T5",
+        "ma_khoa": "KH005",
+        "ma_gv": "GV003",
+        "si_so_toi_da": 10,
+        "ngay_khai_giang": "29/09/2026",
+        "lich_hoc": "Thứ 3, 5 (18:30-20:30)"
+    }
+]

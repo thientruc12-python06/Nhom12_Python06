@@ -1,0 +1,42 @@
+[
+    {
+        "loai": "Cơ bản",
+        "ma": "KH001",
+        "ten": "Tiếng Anh nền tảng A1",
+        "so_buoi": 36,
+        "hoc_phi_co_ban": 3600000.0
+    },
+    {
+        "loai": "Cơ bản",
+        "ma": "KH002",
+        "ten": "Tiếng Anh sơ cấp A2",
+        "so_buoi": 40,
+        "hoc_phi_co_ban": 4200000.0
+    },
+    {
+        "loai": "Giao tiếp",
+        "ma": "KH003",
+        "ten": "Giao tiếp công sở",
+        "so_buoi": 30,
+        "hoc_phi_co_ban": 3800000.0,
+        "phu_phi_tai_lieu": 400000.0
+    },
+    {
+        "loai": "Luyện thi",
+        "ma": "KH004",
+        "ten": "Luyện thi IELTS 6.5",
+        "so_buoi": 48,
+        "hoc_phi_co_ban": 5000000.0,
+        "chung_chi": "IELTS",
+        "phi_thi_thu": 600000.0
+    },
+    {
+        "loai": "Luyện thi",
+        "ma": "KH005",
+        "ten": "Luyện thi TOEIC 700+",
+        "so_buoi": 40,
+        "hoc_phi_co_ban": 4500000.0,
+        "chung_chi": "TOEIC",
+        "phi_thi_thu": 450000.0
+    }
+]

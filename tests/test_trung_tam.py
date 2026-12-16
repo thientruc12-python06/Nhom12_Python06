@@ -5,7 +5,9 @@ import tempfile
 import unittest
 from datetime import date, timedelta
 
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(PROJECT_DIR, "app"))
+sys.path.insert(0, PROJECT_DIR)
 
 import storage  # noqa: E402
 from exceptions import (DuLieuKhongHopLeError, FileDuLieuError, KhongTimThayError,  # noqa: E402
@@ -327,6 +329,93 @@ class TestTienIch(unittest.TestCase):
     def test_tong_de_quy(self):
         self.assertEqual(tong_de_quy([]), 0)
         self.assertEqual(tong_de_quy([1, 2, 3, 4]), 10)
+
+
+class TestNangCap(unittest.TestCase):
+    def setUp(self):
+        self.sv = tao_service()
+
+    def test_xep_loai_xuat_sac_va_trang_thai_hoc_phi(self):
+        self.assertEqual(phan_loai_diem(9.5), "Xuất sắc")
+        self.assertEqual(phan_loai_diem(9.49), "Giỏi")
+        dk = self.sv.dang_ky_lop("HV001", "L001")
+        self.assertEqual(self.sv.trang_thai_hoc_phi(dk), "no")
+        self.sv.thu_hoc_phi(dk.ma, 1000000)
+        self.assertEqual(self.sv.trang_thai_hoc_phi(dk), "mot_phan")
+        self.sv.thu_hoc_phi(dk.ma, dk.cong_no)
+        self.assertEqual(self.sv.trang_thai_hoc_phi(dk), "du")
+
+    def test_tai_khoan_bam_mat_khau_va_phan_quyen(self):
+        tk = self.sv.dang_ky_tai_khoan_hoc_vien(
+            "Học Viên 1", "0900000001", "hv001_user", "Secret123", "Secret123"
+        )
+        self.assertEqual(tk.vai_tro, "hoc_vien")
+        self.assertEqual(tk.ma_hv, "HV001")
+        self.assertTrue(tk.mat_khau_hash.startswith("pbkdf2_sha256$"))
+        self.assertIsNotNone(self.sv.xac_thuc_tai_khoan("hv001_user", "Secret123"))
+        self.assertIsNone(self.sv.xac_thuc_tai_khoan("hv001_user", "SaiMatKhau"))
+        admin = self.sv.xac_thuc_tai_khoan("admin@trungtam.vn", "Admin@123")
+        self.assertIsNotNone(admin)
+        self.assertEqual(admin.vai_tro, "admin")
+        with self.assertRaises(TrungMaError):
+            self.sv.dang_ky_tai_khoan_hoc_vien("Nguyen Van A", "0912345678", "admin@trungtam.vn", "123456", "123456")
+        with self.assertRaises(TrungMaError):
+            self.sv.dang_ky_tai_khoan_hoc_vien("Nguyen Van B", "0912345678", "hv001_user", "123456", "123456")
+
+    def test_dang_ky_cong_khai_hoc_thu_va_kiem_tra(self):
+        hv, lop, dk, la_moi = self.sv.dang_ky_khoa_hoc_cong_khai("Học Viên 1", "0900000001", "KH001")
+        self.assertFalse(la_moi)
+        self.assertEqual(hv.ma, "HV001")
+        self.assertEqual(lop.ma, "L001")
+        self.assertIn(dk.ma, self.sv.dang_ky)
+
+        so_dk = len(self.sv.dang_ky)
+        kt = self.sv.dang_ky_kiem_tra("Người Mới", "0911223344", "moi@mail.com", "Cơ bản (A1 - A2)", "IELTS")
+        ht = self.sv.dang_ky_hoc_thu("Người Học Thử", "0922334455")
+        self.assertEqual(len(self.sv.dang_ky), so_dk)
+        self.assertIn(kt.ma, self.sv.kiem_tra)
+        self.assertIn(ht.ma, self.sv.hoc_thu)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            duong_dan = os.path.join(tmp, "full.json")
+            storage.luu_service(self.sv, duong_dan)
+            sv2, canh_bao = storage.nap_service(duong_dan)
+        self.assertEqual(canh_bao, [])
+        self.assertEqual(sv2.to_dict(), self.sv.to_dict())
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+class TestThongKeTheoThang(unittest.TestCase):
+    def test_phan_biet_ngay_dang_ky_va_ngay_thu_tien(self):
+        from chuc_nang import ThongKeTheoThang
+
+        sv = tao_service()
+        dk_thang_12 = sv.dang_ky_lop("HV001", "L001", ngay=date(2026, 12, 2))
+        dk_thang_12.nop_tien(500000, ngay=date(2026, 12, 5))
+        dk_thang_11 = sv.dang_ky_lop("HV002", "L001", ngay=date(2026, 11, 20))
+        dk_thang_11.nop_tien(300000, ngay=date(2026, 12, 8))
+
+        d = ThongKeTheoThang.tinh_du_lieu(sv, 12, 2026)
+        self.assertEqual(d["luot_dang_ky"], 1)
+        self.assertEqual(d["tien_thu_thang"], 800000)
+        self.assertEqual(d["phai_thu_dang_ky"], dk_thang_12.phai_dong)
+        self.assertEqual(d["no_tu_thang_truoc"], dk_thang_11.cong_no)
+
+    def test_thanh_toan_thang_sau_khong_tinh_vao_thang_dang_ky(self):
+        from chuc_nang import ThongKeTheoThang
+
+        sv = tao_service()
+        dk = sv.dang_ky_lop("HV001", "L001", ngay=date(2026, 11, 28))
+        dk.nop_tien(250000, ngay=date(2026, 12, 3))
+        thang_11 = ThongKeTheoThang.tinh_du_lieu(sv, 11, 2026)
+        thang_12 = ThongKeTheoThang.tinh_du_lieu(sv, 12, 2026)
+        self.assertEqual(thang_11["luot_dang_ky"], 1)
+        self.assertEqual(thang_11["tien_thu_thang"], 0)
+        self.assertEqual(thang_12["luot_dang_ky"], 0)
+        self.assertEqual(thang_12["tien_thu_thang"], 250000)
 
 
 if __name__ == "__main__":

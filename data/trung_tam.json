@@ -204,14 +204,18 @@
       "ma": "KH001",
       "ten": "Tiếng Anh nền tảng A1",
       "so_buoi": 36,
-      "hoc_phi_co_ban": 3600000.0
+      "hoc_phi_co_ban": 3600000.0,
+      "trinh_do": "",
+      "trang_thai": "Đang mở"
     },
     {
       "loai": "Cơ bản",
       "ma": "KH002",
       "ten": "Tiếng Anh sơ cấp A2",
       "so_buoi": 40,
-      "hoc_phi_co_ban": 4200000.0
+      "hoc_phi_co_ban": 4200000.0,
+      "trinh_do": "",
+      "trang_thai": "Đang mở"
     },
     {
       "loai": "Giao tiếp",
@@ -219,6 +223,8 @@
       "ten": "Giao tiếp công sở",
       "so_buoi": 30,
       "hoc_phi_co_ban": 3800000.0,
+      "trinh_do": "",
+      "trang_thai": "Đang mở",
       "phu_phi_tai_lieu": 400000.0
     },
     {
@@ -227,6 +233,8 @@
       "ten": "Luyện thi IELTS 6.5",
       "so_buoi": 48,
       "hoc_phi_co_ban": 5000000.0,
+      "trinh_do": "",
+      "trang_thai": "Đang mở",
       "chung_chi": "IELTS",
       "phi_thi_thu": 600000.0
     },
@@ -236,6 +244,8 @@
       "ten": "Luyện thi TOEIC 700+",
       "so_buoi": 40,
       "hoc_phi_co_ban": 4500000.0,
+      "trinh_do": "Luyện thi TOEIC",
+      "trang_thai": "Tạm dừng",
       "chung_chi": "TOEIC",
       "phi_thi_thu": 450000.0
     }
@@ -248,7 +258,9 @@
       "ma_gv": "GV002",
       "si_so_toi_da": 8,
       "ngay_khai_giang": "01/10/2026",
-      "lich_hoc": "Thứ 2, 4 (8:00-10:00)"
+      "lich_hoc": "Thứ 2, 4 (8:00-10:00)",
+      "phong_hoc": "",
+      "trang_thai": "Đang học"
     },
     {
       "ma": "L002",
@@ -257,7 +269,9 @@
       "ma_gv": "GV002",
       "si_so_toi_da": 10,
       "ngay_khai_giang": "25/08/2026",
-      "lich_hoc": "Thứ 3, 5 (18:30-20:30)"
+      "lich_hoc": "Thứ 3, 5 (18:30-20:30)",
+      "phong_hoc": "",
+      "trang_thai": "Đang học"
     },
     {
       "ma": "L003",
@@ -266,7 +280,9 @@
       "ma_gv": "GV003",
       "si_so_toi_da": 8,
       "ngay_khai_giang": "01/10/2026",
-      "lich_hoc": "Thứ 7, CN (9:00-11:00)"
+      "lich_hoc": "Thứ 7, CN (9:00-11:00)",
+      "phong_hoc": "",
+      "trang_thai": "Đang học"
     },
     {
       "ma": "L004",
@@ -275,7 +291,9 @@
       "ma_gv": "GV001",
       "si_so_toi_da": 12,
       "ngay_khai_giang": "02/09/2026",
-      "lich_hoc": "Thứ 2, 4, 6 (19:00-21:00)"
+      "lich_hoc": "Thứ 2, 4, 6 (19:00-21:00)",
+      "phong_hoc": "",
+      "trang_thai": "Đang học"
     },
     {
       "ma": "L005",
@@ -284,7 +302,9 @@
       "ma_gv": "GV003",
       "si_so_toi_da": 10,
       "ngay_khai_giang": "29/09/2026",
-      "lich_hoc": "Thứ 3, 5 (18:30-20:30)"
+      "lich_hoc": "Thứ 3, 5 (18:30-20:30)",
+      "phong_hoc": "P.101",
+      "trang_thai": "Đang học"
     }
   ],
   "dang_ky": [
@@ -673,5 +693,46 @@
       "diem_gk": 6.1,
       "diem_ck": 3.6
     }
-  ]
+  ],
+  "hoc_thu": [
+    {
+      "ma": "HT001",
+      "ho_ten": "Huhuiih",
+      "sdt": "0976524222",
+      "ngay_dk": "11/12/2026",
+      "trang_thai": "Chờ liên hệ"
+    },
+    {
+      "ma": "HT002",
+      "ho_ten": "Ho Kim Nho",
+      "sdt": "0368949427",
+      "ngay_dk": "12/12/2026",
+      "trang_thai": "Chờ liên hệ"
+    }
+  ],
+  "kiem_tra": [
+    {
+      "ma": "KT001",
+      "ho_ten": "Kimnho",
+      "sdt": "0368949427",
+      "email": "mnho27@gmail.com",
+      "trinh_do": "Mất gốc / Mới bắt đầu",
+      "nhu_cau": "Luyện thi IELTS",
+      "ngay_dk": "12/12/2026",
+      "trang_thai": "Đã liên hệ"
+    }
+  ],
+  "tai_khoan": [
+    {
+      "ten_dang_nhap": "huhi",
+      "ho_ten": "Thiên Trúc",
+      "sdt": "0987654543",
+      "email": "",
+      "mat_khau_hash": "pbkdf2_sha256$c2a6d6305ae07d1ad90103118118f39e$68073679536ddc264273bb308a7d3803d437562e076ded74d2e19ce785b74ed7",
+      "vai_tro": "hoc_vien",
+      "ma_hv": "HV025",
+      "ngay_tao": "16/12/2026"
+    }
+  ],
+  "admin_password_hash": "pbkdf2_sha256$93d789b024babde1d8836942a41cd8c6$c1c74ab3716447ea59eb22b4d38fc3177cc941f0976b809b37f7a4dc764d15d2"
 }
